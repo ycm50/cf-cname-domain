@@ -1,0 +1,37 @@
+# A档 (CF边缘确认, <=160ms)
+icook.hk
+nrtcfdns.zone.id
+cloudflare-ip.mofashi.ltd
+cdn.tzpro.xyz
+cloudflare.182682.xyz
+saas.sin.fan
+
+# B档 (CF边缘确认, 190-270ms)
+cdn.2020111.xyz
+cdns.doon.eu.org
+fn.130519.xyz
+bestcf.030101.xyz
+cnae.top
+time.is
+staticdelivery.nexusmods.com
+cf.877774.xyz
+cf.0sm.com
+cf.090227.xyz
+ehvip.93at.com
+cfip.1323123.xyz
+mfa.gov.ua
+dns.5712360.xyz
+
+# 不可用
+cf.877771.xyz
+cfd.url0.top
+cf.130519.xyz
+cf.008500.xyz
+cf.345673.xyz
+nrt.xxxxxxxx.nyc.mn
+777.ai7777777.xyz
+cfip.cfcdn.vip
+bestcf.top
+www.visa.cn
+tencentapp.cn
+byoip.top
